@@ -37,7 +37,11 @@ p{text-wrap:pretty}
 /* Header */
 .site-header{position:sticky;top:0;z-index:20;background:var(--dawn)}
 .nav{display:flex;align-items:center;justify-content:space-between;min-height:72px}
-.brand{font:650 1.2rem var(--serif);color:var(--forest);text-decoration:none;padding:10px 0}
+.brand{flex:none;padding:8px 0}
+.brand img{width:250px}
+@media(max-width:1120px){.brand img{width:180px}}
+@media(max-width:900px){.brand img{width:220px}}
+@media(max-width:380px){.brand img{width:185px}}
 .nav ul{display:flex;align-items:center;gap:6px}
 .nav li a{display:block;padding:12px;text-decoration:none;font-weight:500;font-size:1rem;border-radius:6px}
 .nav li a:hover{background:#dde7c8}
