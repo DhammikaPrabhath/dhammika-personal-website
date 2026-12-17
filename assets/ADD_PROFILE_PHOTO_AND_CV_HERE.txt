@@ -1,1 +1,0 @@
-Place your profile photo and CV PDF in this folder. Update index.html with their paths.
